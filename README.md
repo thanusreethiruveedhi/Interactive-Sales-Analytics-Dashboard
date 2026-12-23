@@ -42,6 +42,6 @@ See the screenshots folder for the dashboard preview.
 - Business insights and reporting
 
 ## Author
-Salma Shaik
+Thiruveedhi Thanusree
 
 **Project:** VirtualWorks Data Analytics – Task 5
